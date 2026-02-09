@@ -1,0 +1,12 @@
+.{
+    .name = .zstbi,
+    .version = "0.0.0",
+    .fingerprint = 0x3c9710543dc8d12f,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
